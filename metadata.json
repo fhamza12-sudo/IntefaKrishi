@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Intefa Krishi Seba",
+  "description": "A high-trust, daily-utility app for rural Bangladeshi farmers to identify pests, get local weather/market info, and purchase Intefa products.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}

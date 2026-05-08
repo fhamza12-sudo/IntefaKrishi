@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+}
+
+.grecaptcha-badge { 
+  visibility: hidden; 
+}
+
+body {
+  background-color: #0E240D;
+  font-family: var(--font-sans);
+}
+
+.markdown-body {
+  font-family: var(--font-sans);
+}
